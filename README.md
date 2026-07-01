@@ -1,7 +1,7 @@
 # Easy Epic Drone Movie Maker (E2DM2)
 
 > **Drone filmmaking, simplified. From flight to epic.**
-> Turn your latest drone flight recording into a polished, music-driven movie — without spending hours in an editor.
+> Turn your latest drone flight recording into a polished, music-driven movie - without spending hours in an editor.
 
 ---
 
@@ -57,4 +57,4 @@ E2DM2 is **entirely free** to download and use with built-in soundtrack library 
 > *"I wanted the finished movie to feel as exciting as the flight itself."*
 
 *"As a busy dad who loves drone flight, I struggled to find the hours needed to edit my footage into high-quality videos. To solve my own problem, I created Easy Epic Drone Movie Maker: a fast, intuitive way to transform raw aerial footage into music-synchronized montages in minutes. I'm opening up this tool to the drone community entirely for free so anyone can make epic edits instantly."*
-— **Félix Ouellet**, Creator of E2DM2
+- **Félix Ouellet**, Creator of E2DM2
